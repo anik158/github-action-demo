@@ -1,0 +1,5 @@
+name: "Tiny Docker"
+description: "Prints a message from a Docker container"
+runs:
+  using: "docker"
+  image: "Dockerfile"

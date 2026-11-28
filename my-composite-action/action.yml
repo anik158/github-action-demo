@@ -1,0 +1,7 @@
+name: "Tiny Composite"
+description: "Prints a message using a composite action"
+runs:
+  using: "composite"
+  steps:
+    - run: echo "Hello from Composite!"
+      shell: bash
